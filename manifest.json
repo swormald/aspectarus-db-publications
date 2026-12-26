@@ -8,6 +8,16 @@
     "records": "db/records.json",
     "provides": {
       "aspectarus.publications.v1": "db/schemas/publications.v1.schema.json"
+    },
+    "note": ["author_citation", "year"],
+    "details": {
+      "author_citation": "Authors",
+      "journal": "Journal",
+      "year": "Year",
+      "record_url": "Publication page",
+      "pdf_asset.license": "PDF license",
+      "pdf_asset.license_url": "License terms",
+      "sources": "Copies and pages"
     }
   }
 }
